@@ -13,8 +13,7 @@ A few starting points for exploring my work, grouped by what you can do in the b
 
 Try asking why 3/4 and 6/8 land at the same point on a number line.
 
-- [Inquiry AI](https://inquiryai.zogmath.com/) — Build a visual model with fraction bars and use guided questions to explain what stayed the same.
-- [ZogMath](https://www.zogmath.com/) — Play Equal Fraction Bars, then try a fresh pair of fractions without the first diagram.
+
 - [Ask Math Solver](https://askmathsolver.com/) — Type a problem or start from a photo. Compare the worked steps with your own solution to find the first line where the two differ.
 
 ### Make something and hand it off
